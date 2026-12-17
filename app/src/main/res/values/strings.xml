@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Influencer.com</string>
+    <string name="brand_title">INFLUENCER.COM</string>
+    <string name="brand_tagline">Connecting Businesses with the Right Influencers Worldwide</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_videos">Commercials</string>
+    <string name="nav_inbox">Messages</string>
+    <string name="nav_hub">Dashboard</string>
+    <string name="action_login">Login</string>
+    <string name="action_sign_up">Sign Up</string>
+    <string name="action_search_hint">Search creator, nickname, @user, brand, city, category...</string>
+</resources>
